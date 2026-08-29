@@ -1,0 +1,64 @@
+{
+  "version": 3,
+  "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEKp6kSD5bONjqw3wArEvNc00+vHizo8Un8q+Lml998iweAPTeAfv/OK8NrVyYy8lRVO+TAoC+mHn3Y534RYtAtw==",
+  "timestamp": "2026-08-29T01:36:35.811635+00:00",
+  "plugins": [
+    {
+      "id": "github",
+      "name": "GitHub Enhancement",
+      "version": "1.1.0",
+      "domains": [
+        "github.com"
+      ],
+      "permissions": [
+        "dom-style",
+        "dom-create",
+        "dom-modify",
+        "dom-event"
+      ],
+      "codeUrl": "https://parquet.dev-app.eu.cc/plugins/github.js",
+      "codeSig": "MEUCIQCRIgVvvSTQs+DQT79UMKBBJdzjjR5GJwVuN4cHjUIohQIgA8XIT+DvtKcjEXWya0ExVYem62+ymZZWoDtD6WpV5U4=",
+      "contentHash": "4ecf6a2c53f230c742c7df3adcb660a9b66cf1c515bfe51d06bb2bf47b237a45",
+      "enabled": true,
+      "timestamp": "2026-08-29T01:36:35.803588+00:00"
+    },
+    {
+      "id": "twitter",
+      "name": "X/Twitter Cyberpunk",
+      "version": "1.1.0",
+      "domains": [
+        "twitter.com",
+        "x.com"
+      ],
+      "permissions": [
+        "dom-style",
+        "dom-modify"
+      ],
+      "codeUrl": "https://parquet.dev-app.eu.cc/plugins/twitter.com.js",
+      "codeSig": "MEQCIDzpC1Tt4wgqcj3lUzbh4plE8DbSqZORvAVNMhjGqwbAAiBV3B5+60G1ifrlnxuXPLIJOkOK7Wk/0+QVr3H4m7zeqg==",
+      "contentHash": "8a0a8e73811c0267917d6207b866d3be6216437ecac50cf4382fc76647696e23",
+      "enabled": true,
+      "timestamp": "2026-08-29T01:36:35.808058+00:00"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube Cyberpunk",
+      "version": "1.1.0",
+      "domains": [
+        "youtube.com"
+      ],
+      "permissions": [
+        "dom-style",
+        "dom-modify",
+        "dom-event"
+      ],
+      "codeUrl": "https://parquet.dev-app.eu.cc/plugins/youtube.js",
+      "codeSig": "MEUCIQCqNDE5iTBoeuArIfNPm6r1r8AYP0fzTWYvNked3ACIaQIgKpC3+4bm+FLLTwXubdzP09apOMFOSyscsFdWOa4SjMc=",
+      "contentHash": "a30e21ffe157f90a43b5f7cb17721d44b34dcfdf40a8b62f195531a761bcd040",
+      "enabled": true,
+      "timestamp": "2026-08-29T01:36:35.811620+00:00"
+    }
+  ],
+  "revoked": [],
+  "registrySig": "MEYCIQD4RFFAjIfST9jsSDTVcFTViNV1rO4EMHWN4/3AhUcmXAIhANwh9ptvkwIwdRG+tL13ifOjv4hwcH4SZv/U3icrGRr4"
+}
